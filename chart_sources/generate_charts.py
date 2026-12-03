@@ -235,7 +235,7 @@ def roadmap_chart():
         text(ax, x + 10, 45, action, size=11.2, ha="center", va="center")
         text(ax, x + 10, 31.5, "成果证据", size=9.5, color=MUTED, ha="center")
         text(ax, x + 10, 21.5, evidence, size=11.5, bold=True, ha="center", color=color)
-    text(ax, 4, 10.5, "路线图为未来规划，不将尚未完成的原型、课程或项目写成既有成果。", size=10.8, color=MUTED)
+    text(ax, 4, 10.5, "路线图为未来1—2年规划，实际进展以各阶段形成的成果记录为准。", size=10.8, color=MUTED)
     footer(ax)
     save(fig, "05-career-roadmap.png")
 
